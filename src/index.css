@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ede6c8;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+    margin-top: -40px;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-right:100px;
+    padding-bottom: 40px;
+}
+
+.nav-links a{
+    cursor: pointer;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 20px;
+    color: #5a4a05;
+
+}
+
+nav img{
+    width: 350px;
+    margin-left:-90px;
+}
+
+.hero{
+    padding: 0px 50px;
+    text-align: center;
+}
+
+.heading{
+    color:#3e3404;
+    font-size: 40px;
+}
+
+.hero p{
+    color:#5a4a05;
+    font-size:25px;
+    padding-top: 20px;
+}
+
+.btn{
+    padding: 15px 40px;
+    margin-top: 20px;
+    color: #ede6c8;
+    background-color: #3e3404;
+}
+
+.product-card{
+   text-align: center;
+ 
+}
+
+.product-card img{
+    width:200px;
+    height:200px;
+    
+}
+
+.product-card h4{
+    color:#ede6c8;
+    margin-top:10px;
+}
+.product-card p{
+    color:#ede6c8;
+    font-size: 10px;
+    margin-top:5px;
+}
+
+.product-card button{
+    padding: 5px 20px;
+    margin-top:5px;
+    color:#3e3404;
+    background-color: #ede6c8;;
+}
+
+.featured-collection{
+    background-color: #3e3404;
+    color:#ede6c8;
+    margin-top:30px;
+
+}
+
+.featured-collection h2{
+    padding: 20px;
+    margin-left:10px;
+    
+}
+.product-container{
+    display:flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding:5px;
+    height:320px;
+    gap:80px;
+}
+.bg{
+    background-image: url("./assets/boot9.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.banner{
+    padding: 100px 80px;
+    text-align: center;
+    color:#3e3404;
+    background: #ede6c8;
+     height:300px;
+     box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+     
+}
+
+.banner button{
+    padding: 15px 40px;
+    margin-top: 20px;
+    color: #ede6c8;
+    background-color: #3e3404;
+}
