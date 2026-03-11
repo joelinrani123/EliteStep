@@ -55,6 +55,7 @@ nav img{
 .btn{
     padding: 15px 40px;
     margin-top: 20px;
+    margin-bottom:40px;
     color: #ede6c8;
     background-color: #3e3404;
 }
@@ -70,13 +71,13 @@ nav img{
     
 }
 
-.product-card h4{
+.product-light h4{
     color:#ede6c8;
     margin-top:10px;
 }
-.product-card p{
+.product-light p{
     color:#ede6c8;
-    font-size: 10px;
+    font-size: 15px;
     margin-top:5px;
 }
 
@@ -84,13 +85,12 @@ nav img{
     padding: 5px 20px;
     margin-top:5px;
     color:#3e3404;
-    background-color: #ede6c8;;
+    background-color: #ede6c8;
 }
 
 .featured-collection{
     background-color: #3e3404;
     color:#ede6c8;
-    margin-top:30px;
 
 }
 
@@ -115,12 +115,10 @@ nav img{
     display:flex;
     justify-content: center;
     align-items: center;
-    
-
+     position:relative;
 }
 
 .banner{
-    padding: 100px 80px;
     text-align: center;
     color:#3e3404;
     background: #ede6c8;
@@ -129,9 +127,86 @@ nav img{
      
 }
 
-.banner button{
-    padding: 15px 40px;
-    margin-top: 20px;
+.OfferBanner{
+ margin:30px 50px;
+ color:#3e3404;
+}
+.OfferBanner button{
+    padding: 15px 40px; 
+    margin-top: 10px;
     color: #ede6c8;
     background-color: #3e3404;
+}
+
+.bg-card{
+    position:absolute;
+    /* height:100%; */
+    width:98%;
+    padding:30px;
+    background: rgba(254, 244, 200, 0.9);
+    color: #3e3404;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.new-arrivals{
+    background-color:#ede6c8; 
+    /* margin-top:30px; */
+}
+
+.new-arrivals h2{
+    padding: 20px;
+    margin-left:10px;
+    color:#3e3404;
+    
+}
+.new-container{
+    display:flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding:5px;
+    height:320px;
+    gap:80px;
+}
+
+.product-dark {
+    color:#5a4a05;
+    font-size: 15px;
+    margin-top:5px;
+}
+.product-dark button{
+     padding: 5px 20px;
+    margin-top:5px;
+    color: #ede6c8;
+    background-color: #3e3404;
+}
+
+.testimonials{
+    background-color: #3e3404;
+    color:#ede6c8;
+}
+.testimonials h2{
+    text-align: center;
+    margin-top: 20px;
+    padding-top:50px;
+}
+
+.testimonial-container{
+    display: flex;
+    color:#3e3404;
+    gap:30px;
+    text-align: center;
+    padding: 100px 120px;
+
+}
+
+.testimonial-card{
+    background-color: #ede6c8;
+    padding:30px 30px;
+    margin-top:-30px;
+}
+
+.border{
+    border-top: 1px solid #ede6c8;
+    padding-bottom: 50px;
 }
